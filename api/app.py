@@ -1,4 +1,4 @@
-
+from flask_cors import CORS
 from flask import Flask, request, jsonify
 import joblib
 import pandas as pd
@@ -6,7 +6,7 @@ import os
 
 # Creation de l'application Flask
 app = Flask(__name__)
-
+CORS(app)
 # Chemin du modele entraine
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
